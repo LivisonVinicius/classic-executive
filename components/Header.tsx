@@ -65,26 +65,39 @@ export default function Header() {
         </nav>
 
         {/* MOBILE MENU BUTTON */}
-        <button className="md:hidden text-white text-2xl" onClick={() => setOpen(!open)}>
-          ☰
-        </button>
+        <div className="flex gap-4 pt-4">
+          {languages.map((lang) => (
+            <button
+              key={lang.code}
+              onClick={() => {
+                changeLanguage(lang.code)
+                setOpen(false)
+              }}
+              className={`text-2xl ${
+                locale === lang.code ? "opacity-100" : "opacity-50"
+              }`}
+            >
+              {lang.label}
+            </button>
+          ))}
+        </div>
       </div>
 
       {/* MOBILE MENU */}
       {open && (
         <div className="md:hidden bg-black/95 backdrop-blur-lg px-6 py-6 flex flex-col gap-6 text-white">
-          {links.map((link) => (
-            <a
-              key={link.name}
-              href={link.href}
-              onClick={() => setOpen(false)}
-              className="text-lg hover:text-[#dec383]"
-            >
-              {link.name}
-            </a>
-          ))}
+          {/*
+  {links.map((link) => (
+    <a
+      key={link.name}
+      href={link.href}
+      className="hover:text-[#dec383] transition"
+    >
+      {link.name}
+    </a>
+  ))}
+  */}
 
-          {/* Language Switcher Mobile */}
           <div className="flex gap-4 pt-4">
             {languages.map((lang) => (
               <button
