@@ -1,0 +1,112 @@
+{
+  "header": {
+    "home": "Inicio",
+    "about": "Quiénes Somos",
+    "services": "Servicios",
+    "quote": "Cotización",
+    "contact": "Contacto"
+  },
+  "hero": {
+    "title": "VIAJES EJECUTIVOS DE ALTO NIVEL",
+    "subtitle": "Traslados premium con comodidad, seguridad y puntualidad para aeropuertos, eventos y recorridos turísticos.",
+    "cta": "Solicitar Cotización"
+  },
+  "whyChooseUs": {
+    "title": "POR QUÉ ELEGIRNOS",
+    "items": [
+      {
+        "title": "Atención Premium",
+        "description": "Servicio personalizado enfocado en la comodidad del cliente."
+      },
+      {
+        "title": "Seguridad Total",
+        "description": "Conductores experimentados y vehículos inspeccionados."
+      },
+      {
+        "title": "Puntualidad Garantizada",
+        "description": "Siempre llegamos a la hora acordada."
+      },
+      {
+        "title": "Flota de Lujo",
+        "description": "Vehículos ejecutivos modernos y confortables."
+      },
+      {
+        "title": "Conductores Bilingües",
+        "description": "Atención preparada para clientes internacionales."
+      },
+      {
+        "title": "Comodidad Exclusiva",
+        "description": "Experiencia premium durante todo el trayecto."
+      }
+    ],
+    "services": ["Traslados al Aeropuerto", "Tours por la Ciudad", "Viajes Corporativos"]
+  },
+  "fleet": {
+    "title": "Vehículos Confortables",
+    "passengers": "pasajeros",
+    "luggage": "equipajes",
+    "features": [
+      "Aire Acondicionado",
+      "Puntualidad Garantizada",
+      "Atención Personalizada"
+    ]
+  },
+  "routes": {
+    "title": "Rutas Más Populares",
+    "cta": "Consultar Precios",
+    "viewAll": "VER TODAS LAS RUTAS",
+    "items": [
+      "Río de Janeiro → Búzios",
+      "Río de Janeiro → Arraial do Cabo",
+      "Río de Janeiro → Angra dos Reis",
+      "Tour por Río"
+    ]
+  },
+  "howItWorks": {
+    "title": "Simple y Rápido",
+    "steps": [
+      {
+        "title": "Solicite su Cotización",
+        "description": "Complete el formulario o contáctenos directamente por WhatsApp."
+      },
+      {
+        "title": "Reciba la Confirmación",
+        "description": "Enviamos rápidamente el precio y todos los detalles del viaje."
+      },
+      {
+        "title": "Su Conductor lo Espera",
+        "description": "Un conductor profesional lo estará esperando en el lugar acordado."
+      }
+    ]
+  },
+  "payment": {
+    "title": "Pago Fácil",
+    "subtitle": "Pago seguro en múltiples monedas",
+    "methods": [
+      "Tarjeta de Crédito/Débito",
+      "Pix",
+      "Efectivo (Real, Dólar, Euro)",
+      "PayPal / Stripe"
+    ]
+  },
+  "cta": {
+    "title": "¿Listo para Conocer Río con Comodidad y Seguridad?",
+    "whatsapp": "Contáctenos Ahora",
+    "quote": "Solicitar Cotización"
+  },
+  "footer": {
+    "contact": "Contacto",
+    "quickLinks": "Enlaces Rápidos",
+    "hours": "Horario",
+    "service": "Atención 24 Horas",
+    "days": "Todos los Días",
+    "rights": "Todos los derechos reservados.",
+    "links": [
+      "Inicio",
+      "Servicios",
+      "Cómo Funciona",
+      "Política de Privacidad",
+      "Términos de Uso"
+    ]
+  }
+}

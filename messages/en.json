@@ -1,0 +1,97 @@
+{
+  "header": {
+    "home": "Home",
+    "about": "About Us",
+    "services": "Services",
+    "quote": "Quote",
+    "contact": "Contact"
+  },
+  "hero": {
+    "title": "HIGH-END EXECUTIVE TRAVEL",
+    "subtitle": "Premium transfers with comfort, safety, and punctuality for airports, events, and city tours.",
+    "cta": "Request a Quote"
+  },
+  "whyChooseUs": {
+    "title": "WHY CHOOSE US",
+    "items": [
+      {
+        "title": "Premium Service",
+        "description": "Personalized service focused on customer comfort."
+      },
+      {
+        "title": "Total Safety",
+        "description": "Experienced drivers and regularly inspected vehicles."
+      },
+      {
+        "title": "Guaranteed Punctuality",
+        "description": "We always arrive at the agreed time."
+      },
+      {
+        "title": "Luxury Fleet",
+        "description": "Modern and comfortable executive vehicles."
+      },
+      {
+        "title": "Bilingual Drivers",
+        "description": "Service prepared for international clients."
+      },
+      {
+        "title": "Exclusive Comfort",
+        "description": "A premium experience throughout the entire journey."
+      }
+    ],
+    "services": ["Airport Transfers", "City Tours", "Corporate Travel"]
+  },
+  "fleet": {
+    "title": "Comfortable Vehicles",
+    "passengers": "passengers",
+    "luggage": "luggage",
+    "features": ["Air Conditioning", "Guaranteed Punctuality", "Personalized Service"]
+  },
+  "routes": {
+    "title": "Most Popular Routes",
+    "cta": "Check Prices",
+    "viewAll": "VIEW ALL ROUTES",
+    "items": [
+      "Rio de Janeiro → Búzios",
+      "Rio de Janeiro → Arraial do Cabo",
+      "Rio de Janeiro → Angra dos Reis",
+      "Rio City Tour"
+    ]
+  },
+  "howItWorks": {
+    "title": "Simple and Fast",
+    "steps": [
+      {
+        "title": "Request Your Quote",
+        "description": "Fill out the form or contact us directly via WhatsApp."
+      },
+      {
+        "title": "Receive Confirmation",
+        "description": "We quickly send the price and all trip details."
+      },
+      {
+        "title": "Your Driver Awaits You",
+        "description": "A professional driver will be waiting at the agreed location."
+      }
+    ]
+  },
+  "payment": {
+    "title": "Easy Payment",
+    "subtitle": "Secure payment in multiple currencies",
+    "methods": ["Credit/Debit Card", "Pix", "Cash (BRL, USD, EUR)", "PayPal / Stripe"]
+  },
+  "cta": {
+    "title": "Ready to Explore Rio with Comfort and Safety?",
+    "whatsapp": "Contact Us Now",
+    "quote": "Request a Quote"
+  },
+  "footer": {
+    "contact": "Contact",
+    "quickLinks": "Quick Links",
+    "hours": "Hours",
+    "service": "24/7 Service",
+    "days": "Every Day",
+    "rights": "All rights reserved.",
+    "links": ["Home", "Services", "How It Works", "Privacy Policy", "Terms of Use"]
+  }
+}
